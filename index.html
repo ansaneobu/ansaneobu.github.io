@@ -344,6 +344,22 @@ h2.sec{
   text-decoration:none;border-bottom:1px solid rgba(150,64,58,.4);padding-bottom:1px;
 }
 .plink::before{content:"✎";font-size:.95em}
+/* 강연·섭외 문의 이메일 */
+.mail-box{
+  display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;
+  margin:16px 0 0;padding-top:14px;border-top:1px dashed var(--line);
+}
+.mail-box .lb{
+  font-size:calc(.78rem * var(--scale));font-weight:600;
+  color:var(--muted);letter-spacing:.02em;
+}
+.mail-box a{
+  font-family:var(--serif);font-size:calc(1.06rem * var(--scale));font-weight:600;
+  color:var(--crimson);text-decoration:none;overflow-wrap:anywhere;
+  border-bottom:1px solid rgba(150,64,58,.45);padding-bottom:2px;
+}
+.mail-box a:hover{color:var(--ink)}
+.mail-box + .plink{margin-top:14px}
 
 /* ------------------------------------------------ piece (humor) */
 .piece p{
@@ -826,7 +842,10 @@ h2.sec{
 
       <div class="note">
         <p><strong style="font-family:var(--serif)">진행과 문의</strong><br>특강(60~90분)과 워크숍(2시간) 외에 연속 강좌(주 1회 × n주)로도 확장할 수 있습니다. 강연 자료는 기관과 사전 협의해 준비하고, 참가자용 유인물과 자산 점검 워크시트를 배포할 수 있습니다. 대면 강연을 기본으로 하되 비대면 가능 여부와 일정·강연료·장비 조건은 협의해 확정합니다.</p>
-        <p class="hint">공개 연락처는 준비 중입니다. 그때까지는 네이버 블로그 ‘안산어부’로 문의를 남겨 주십시오.</p>
+        <div class="mail-box">
+          <span class="lb">강연·섭외 문의</span>
+          <a href="mailto:bobosnet@naver.com">bobosnet@naver.com</a>
+        </div>
         <a class="plink" href="https://blog.naver.com/bobosnet">네이버 블로그 ‘안산어부’</a>
       </div>
     </div>
