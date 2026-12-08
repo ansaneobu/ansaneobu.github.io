@@ -353,10 +353,11 @@ h2.sec{
   font-size:calc(.78rem * var(--scale));font-weight:600;
   color:var(--muted);letter-spacing:.02em;
 }
-.mail-box a{
+.mail-box a,.mail-box .addr{
   font-family:var(--serif);font-size:calc(1.06rem * var(--scale));font-weight:600;
   color:var(--crimson);text-decoration:none;overflow-wrap:anywhere;
   border-bottom:1px solid rgba(150,64,58,.45);padding-bottom:2px;
+  -webkit-user-select:all;user-select:all;
 }
 .mail-box a:hover{color:var(--ink)}
 .mail-box + .plink{margin-top:14px}
